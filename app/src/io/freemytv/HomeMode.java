@@ -81,7 +81,7 @@ final class HomeMode {
         if (pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK) || pm.hasSystemFeature(PackageManager.FEATURE_TELEVISION)) return false;
         UiModeManager mode = c.getSystemService(UiModeManager.class);
         if (mode != null && mode.getCurrentModeType() == Configuration.UI_MODE_TYPE_TELEVISION) return false;
-        return pm.hasSystemFeature(PackageManager.FEATURE_TELEPHONY);
+        return false;hasSystemFeature(PackageManager.FEATURE_TELEPHONY);
     }
 
     /** What the settings and the refused switch say on a phone. */
